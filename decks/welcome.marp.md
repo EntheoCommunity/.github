@@ -4,7 +4,7 @@ theme: default
 paginate: true
 size: 16:9
 title: Welcome to EntheoCommunity
-description: A place being kept. A short first walk through this home on GitHub, in seven stops, for the day it is wanted.
+description: A home offered as a gift, not yet answered. A short first walk through this home on GitHub, in seven stops, for the day it is wanted.
 style: |
   /* Tone: the organisation's four shades from my-template/proposals-template/TONES.md (bare hex, no #). The ground is
      the walkthrough deck's slate for every family; the family shows in the left rule, the stops, the headings' rule and
@@ -42,7 +42,7 @@ style: |
 
 <!--
   EntheoCommunity's welcome, filled from my-template/decks-template/welcome.marp.md (2026-11-01 redesign) in the wine
-  family (853943, 721212, a0201c, f0ffeb), then read once and reworded for a home that is empty on purpose. Public
+  family (853943, 721212, a0201c, f0ffeb), then read once and reworded for a home that says little on purpose. Public
   (EntheoCommunity/.github/decks). The gift itself is on its own slides, decks/opening-your-gift.marp.md; nothing here
   asks anything of anyone. Render: my-template/decks-template/README.md.
 -->
@@ -54,19 +54,19 @@ style: |
 
 # Welcome to EntheoCommunity
 
-## A place being kept: seven short stops, for the day they are wanted
+## A home offered as a gift: seven short stops, for the day they are wanted
 
-<span class="small">A gift, and a foundation. This home waits, with nothing asked of anyone. Every slide points at a real page; the deck only shows the order to open them in. Nothing here asks you to type a command.</span>
+<span class="small">A gift from a member, not yet answered. This home waits, with nothing asked of anyone. The community's own site, entheo.community, is its front door. Every slide points at a real page; the deck only shows the order to open them in. Nothing here asks you to type a command.</span>
 
 <div class="rail"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
 
 ---
 
-# <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></svg> A place being kept
+# <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></svg> A home, offered
 
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg> **A gift, with a name on the door.** EntheoCommunity is a home on GitHub kept for Entheo Community: a foundation, and nothing more yet.
-- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> **Empty on purpose.** No page here speaks for Entheo Community. What this place is for gets decided in a conversation, not on a slide.
-- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /> <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg> **An owner's seat, and a spare key.** Christopher is the second owner, so the place never depends on one person.
+- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> **Little on purpose.** No page here speaks for Entheo Community. Whether to keep this home is the community's to say, not a slide's.
+- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /> <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg> **An owner's seat, kept.** Today Christopher is the only owner; the seat is the community's whenever it wants it, and he stays on as a spare key only if asked.
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></svg> **Nothing to do today.** Asking for anything is still one message to Christopher. The stops below are for whenever the day comes, if it does.
 
 <div class="rail"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>

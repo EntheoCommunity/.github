@@ -1,25 +1,27 @@
 <p align="center">
-  <img alt="EntheoCommunity on GitHub: nine small stars arrive one by one and join into a single constellation, wine on a dark ground. A place being kept for Entheo Community. A foundation, and nothing more yet." src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/banner.svg" width="100%">
+  <img alt="EntheoCommunity on GitHub: small stars arrive one by one and join into a single constellation, in the community's wine red on a dark ground. A home on GitHub, offered as a gift to Entheo Community, and not yet answered." src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/banner.svg" width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/EntheoCommunity/.github/blob/main/OPENING-YOUR-GIFT.md"><img alt="Opening your gift" src="https://img.shields.io/badge/opening-your_gift-853943?style=flat-square"></a>
-  <img alt="Status: a place being kept" src="https://img.shields.io/badge/status-a_place_being_kept-721212?style=flat-square">
-  <img alt="Set up on 2026-11-23" src="https://img.shields.io/badge/set_up-2026--11--23-a0201c?style=flat-square">
+  <img alt="Status: offered, not yet answered" src="https://img.shields.io/badge/status-offered,_not_yet_answered-721212?style=flat-square">
+  <img alt="Set up on 2026-12-15" src="https://img.shields.io/badge/set_up-2026--12--15-a0201c?style=flat-square">
   <img alt="For Entheo Community" src="https://img.shields.io/badge/for-Entheo_Community-64748b?style=flat-square">
 </p>
 
-## <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/sprout.svg" width="24" height="24" alt=""> A place being kept
+## <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/sprout.svg" width="24" height="24" alt=""> A gift, offered
 
-**EntheoCommunity** is a place being kept for Entheo Community. Christopher W ([@drasticstatic](https://github.com/drasticstatic)) set it up
-as a gift, and it is not yet Entheo Community's own: nothing here speaks for Entheo Community. It is a foundation, and nothing more yet.
+**Entheo Community's own home is [entheo.community](https://www.entheo.community/).** Everything about the community,
+in its own words, is there.
 
-What it is for has not been decided, and it will not be decided on these pages. The first step is a conversation.
-Until then this home waits. It asks nothing of Entheo Community, and nothing of a visitor.
+**EntheoCommunity** on GitHub is a home offered to Entheo Community as a gift by Christopher W
+([@drasticstatic](https://github.com/drasticstatic)), a member of the community. It is offered and **not yet
+answered**: nothing here speaks for Entheo Community, and the community can change any of it, take it over, or have it
+taken down, with one word. It asks nothing of a visitor.
 
 - <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/gift.svg" width="16" height="16" alt=""> **A gift, opened at Entheo Community's own pace:** [Opening your gift](https://github.com/EntheoCommunity/.github/blob/main/OPENING-YOUR-GIFT.md) says what has been given, in plain words, and asks for nothing.
-- <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **Kept ready:** a private reading room, procedures and proposals. A PDF arrives beside each page once it is on GitHub. None of them holds anything of Entheo Community's yet.
-- <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/key-round.svg" width="16" height="16" alt=""> **No single point of failure:** Entheo Community's seat here is an owner's, with a second owner beside it as a spare key.
+- <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **Kept ready:** a front page that points to [entheo.community](https://www.entheo.community/), a shelf for the community's mark, a private reading room, procedures and proposals. None of them speaks for the community.
+- <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/key-round.svg" width="16" height="16" alt=""> **The keys are the community's:** an owner's seat is kept for Entheo Community, whenever it wants one. Until then Christopher W is the only owner.
 
 ## <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/book-open.svg" width="24" height="24" alt=""> Decks, procedures and proposals
 
@@ -38,21 +40,21 @@ Until then this home waits. It asks nothing of Entheo Community, and nothing of 
 
 | | |
 | --- | --- |
-| <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/heart.svg" width="16" height="16" alt=""> **Entheo Community** | this home is kept for Entheo Community, with an owner's seat. What is said here in Entheo Community's name is Entheo Community's alone to decide |
-| <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/flask-conical.svg" width="16" height="16" alt=""> **Christopher W** ([@drasticstatic](https://github.com/drasticstatic)) | set this home up as a gift and keeps it, with his helpers Alfred ([Claude Code](https://drasticstatic.github.io/anthropas-argus-alfred-public-preview/)) and [Littlebird](https://drasticstatic.github.io/littlebird-ambassador-public-preview/) (he is one of Littlebird's ambassadors, which is why it is named here). He is the second owner: a spare key, so the place never depends on one person |
+| <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/heart.svg" width="16" height="16" alt=""> **Entheo Community** | this home is offered to Entheo Community, with an owner's seat kept for it. What is said here in Entheo Community's name is the community's alone to decide. Its own site: [entheo.community](https://www.entheo.community/) |
+| <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/flask-conical.svg" width="16" height="16" alt=""> **Christopher W** ([@drasticstatic](https://github.com/drasticstatic)) | set this home up as a gift and keeps it, with his helpers Alfred ([Claude Code](https://drasticstatic.github.io/anthropas-argus-alfred-public-preview/)) and [Littlebird](https://drasticstatic.github.io/littlebird-ambassador-public-preview/) (he is one of Littlebird's ambassadors, which is why it is named here). Today he is its only owner; once the community holds the keys, he stays on as a second owner, a spare key, only if the community wants him to |
 
 ## <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/building-2.svg" width="24" height="24" alt=""> Repositories
 
 | Repository | What it holds |
 | --- | --- |
 | [.github](https://github.com/EntheoCommunity/.github) | this profile, the decks in `decks/`, and the defaults every repository here shares |
-| [entheocommunity.github.io](https://github.com/EntheoCommunity/entheocommunity.github.io) | the address kept for a website. What it is for has not been decided |
-| [brand-assets](https://github.com/EntheoCommunity/brand-assets) | a shelf kept for a logo, pictures and colours, and a page on who may use them. It holds none of Entheo Community's yet |
+| [entheocommunity.github.io](https://github.com/EntheoCommunity/entheocommunity.github.io) | one quiet page that points to [entheo.community](https://www.entheo.community/), the community's own site. Closed to search engines until the community says |
+| [brand-assets](https://github.com/EntheoCommunity/brand-assets) | the community's own mark, as its own site serves it, with where each file came from; its colours; and a page on who may use them. All rights are the community's |
 | [reading-room-public](https://github.com/EntheoCommunity/reading-room-public) | the reading room's public front page, and only the pages listed for visitors (copied in by a sync, never edited by hand) |
 | [ops-standard-operating-procedures-public](https://github.com/EntheoCommunity/ops-standard-operating-procedures-public) | the procedures listed for visitors (copied in by a sync, never edited by hand) |
 
-Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`, `legal`. Their names are
-public; their contents are not.
+Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`. Their names are public;
+their contents are not.
 
 ## <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/shield-check.svg" width="24" height="24" alt=""> Community health
 
@@ -65,8 +67,8 @@ public; their contents are not.
 
 - **Code:** MIT, see [`LICENSE`](https://github.com/EntheoCommunity/.github/blob/main/LICENSE)
 - **Written content:** CC BY-SA 4.0, see [`LICENSE-CONTENT`](https://github.com/EntheoCommunity/.github/blob/main/LICENSE-CONTENT)
-- **The EntheoCommunity name, and any logo or mark that arrives later:** Entheo Community's own, covered by neither licence, see [`TRADEMARKS.md`](https://github.com/EntheoCommunity/.github/blob/main/TRADEMARKS.md)
+- **The Entheo Community name and its mark:** the community's own, covered by neither licence, see [`TRADEMARKS.md`](https://github.com/EntheoCommunity/.github/blob/main/TRADEMARKS.md)
 
 ---
 
-<p align="center"><sub>Kept ready by the drasticstatic lab, as a gift. Entheo Community is welcome to reshape this space at any time. Icons: Lucide (ISC).</sub></p>
+<p align="center"><sub>Offered as a gift by a member, with the drasticstatic lab. Entheo Community is welcome to reshape this space, take it over or have it taken down, at any time. Icons: Lucide (ISC).</sub></p>

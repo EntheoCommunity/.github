@@ -45,7 +45,7 @@ An invitation lapses after a week. A lapsed one is simply sent again: one messag
 | this `.github` repository: the profile, the decks ([welcome](decks/welcome.marp.pdf), [opening your gift](decks/opening-your-gift.marp.pdf)) | `reading-room`: everything written for this home |
 | `entheocommunity.github.io`: the address kept for a website | `proposals`: ideas offered, never asked |
 | `brand-assets`: a shelf for a logo and pictures, and who may use them | `ops-standard-operating-procedures`: every procedure |
-| `reading-room-public`: the [visitors' front page](https://entheocommunity.github.io/reading-room-public/) | `legal`: a place for paperwork, for the owner and counsel only |
+| `reading-room-public`: the [visitors' front page](https://entheocommunity.github.io/reading-room-public/) | |
 | `ops-standard-operating-procedures-public`: the procedures listed for visitors | |
 
 The organisation's base permission is **none**: a private repository is read only by owners and the teams given it.
@@ -106,7 +106,8 @@ In any repository of EntheoCommunity:
 
 1. Read the repository's `README.md` and this organisation's `CONTRIBUTING.md` first, and `AGENTS.md` where there is one.
 2. Work on a branch of your own and open a pull request into `main`. Never merge, never force-push.
-3. This home is empty on purpose. Write nothing about the person it is kept for, and do not guess at what it is for.
+3. This home says little on purpose. Write nothing in Entheo Community's name, nothing about its practice, beliefs, law,
+   safety or sourcing beyond a link to its own pages, and do not guess at what it is for.
    When unsure, ask your person before writing anything.
 4. Never paste, commit or ask for secrets. If the secret scan stops a commit, name the file and the line, never the
    value, and never use `--no-verify`.

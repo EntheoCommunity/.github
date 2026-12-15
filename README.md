@@ -9,7 +9,7 @@
 
 ![Holds](https://img.shields.io/badge/Holds-profile_·_decks_·_defaults-853943?style=flat-square)
 [![Licence](https://img.shields.io/badge/Licence-MIT_·_CC_BY--SA-721212?style=flat-square)](./LICENSE)
-![Set up](https://img.shields.io/badge/Set_up-2026--11--23-a0201c?style=flat-square)
+![Set up](https://img.shields.io/badge/Set_up-2026--12--15-a0201c?style=flat-square)
 ![For](https://img.shields.io/badge/For-Everyone_who_arrives-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** EntheoCommunity › `.github` · public · `main` is the working branch
@@ -20,7 +20,7 @@
 
 1. <img src="assets/icons/shapes.svg" width="16" height="16" alt=""> **What this is.** The repository behind [the organisation page](https://github.com/EntheoCommunity): GitHub shows [`profile/README.md`](profile/README.md) there.
 2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Anyone who arrives at this home on GitHub, and anyone changing the pages every repository here shares.
-3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Entheo Community? [`OPENING-YOUR-GIFT.md`](OPENING-YOUR-GIFT.md), whenever you like. Visiting? [The organisation page](https://github.com/EntheoCommunity). Joined? [`ONBOARDING.md`](ONBOARDING.md).
+3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** From Entheo Community? [`OPENING-YOUR-GIFT.md`](OPENING-YOUR-GIFT.md), whenever you like. Visiting? [The organisation page](https://github.com/EntheoCommunity). Joined? [`ONBOARDING.md`](ONBOARDING.md).
 
 ## <img src="assets/icons/list-checks.svg" width="24" height="24" alt=""> What is inside
 
@@ -32,10 +32,10 @@
 | <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> | [`ONBOARDING.md`](ONBOARDING.md) | for anyone who has joined: two-factor sign-in, bringing a helper, how the work is done |
 | <img src="assets/icons/git-pull-request.svg" width="16" height="16" alt=""> | [`CONTRIBUTING.md`](CONTRIBUTING.md) | the default contributing guide for repositories here that have none of their own |
 | <img src="assets/icons/shield-check.svg" width="16" height="16" alt=""> | [`SECURITY.md`](SECURITY.md) | how to report a security problem |
-| <img src="assets/icons/tags.svg" width="16" height="16" alt=""> | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE), [`LICENSE-CONTENT`](LICENSE-CONTENT) | code is MIT; written content is CC BY-SA 4.0; the name on the door belongs to the person it is kept for |
+| <img src="assets/icons/tags.svg" width="16" height="16" alt=""> | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE), [`LICENSE-CONTENT`](LICENSE-CONTENT) | code is MIT; written content is CC BY-SA 4.0; the name on the door and the mark belong to Entheo Community |
 
-This home holds nothing of Entheo Community's yet, on purpose. These pages say a place is being kept, and the first step is a
-conversation.
+This home is offered to Entheo Community as a gift, and it is not yet answered. Nothing here speaks for the community: its
+own words are on its own site, [entheo.community](https://www.entheo.community/).
 
 ## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
 
