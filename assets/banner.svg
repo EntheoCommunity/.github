@@ -16,34 +16,34 @@
     .halo { opacity: 0 }
   </style>
   <defs>
-    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#31133d"/><stop offset="1" stop-color="#181127"/></linearGradient>
-    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="668" y1="0" x2="1160" y2="0"><stop offset="0.00" stop-color="#a0201c"/><stop offset="0.50" stop-color="#853943"/><stop offset="1.00" stop-color="#e091eb"/></linearGradient>
-    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="620" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#853943" stop-opacity="0"/><stop offset=".35" stop-color="#853943"/><stop offset="1" stop-color="#e091eb"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#321017"/><stop offset="1" stop-color="#190f19"/></linearGradient>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="668" y1="0" x2="1160" y2="0"><stop offset="0.00" stop-color="#a62d2a"/><stop offset="0.50" stop-color="#995961"/><stop offset="1.00" stop-color="#c9b4ad"/></linearGradient>
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="620" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#995961" stop-opacity="0"/><stop offset=".35" stop-color="#995961"/><stop offset="1" stop-color="#c9b4ad"/></linearGradient>
     <clipPath id="card"><rect width="1200" height="260" rx="18"/></clipPath>
   </defs>
   <g clip-path="url(#card)">
     <!-- an opaque ground: the same picture on GitHub's light and dark themes -->
     <rect width="1200" height="260" fill="url(#ground)"/>
-    <path d="M838.0 220A120 120 0 0 1 1078.0 220Z" fill="#4e175b" fill-opacity=".28"/>
-    <path class="arrive" style="animation-delay:0.30s" d="M816.0 217.4A142 142 0 0 1 819.5 188.5" fill="none" stroke="#711c80" stroke-width="28"/>
-    <path class="arrive" style="animation-delay:0.58s" d="M820.7 183.5A142 142 0 0 1 831.1 156.3" fill="none" stroke="#7e1e8e" stroke-width="28"/>
-    <path class="arrive" style="animation-delay:0.86s" d="M833.5 151.8A142 142 0 0 1 850.0 127.8" fill="none" stroke="#8b1f9c" stroke-width="28"/>
-    <path class="arrive" style="animation-delay:1.14s" d="M853.4 123.9A142 142 0 0 1 875.2 104.6" fill="none" stroke="#9821aa" stroke-width="28"/>
-    <path class="arrive" style="animation-delay:1.42s" d="M879.4 101.7A142 142 0 0 1 905.2 88.2" fill="none" stroke="#a623b7" stroke-width="28"/>
-    <path class="arrive" style="animation-delay:1.70s" d="M910.0 86.3A142 142 0 0 1 938.3 79.4" fill="none" stroke="#b324c5" stroke-width="28"/>
-    <path class="arrive" style="animation-delay:1.98s" d="M943.4 78.8A142 142 0 0 1 972.6 78.8" fill="none" stroke="#e091eb" stroke-width="34"/>
-    <path class="arrive" style="animation-delay:1.70s" d="M977.6 79.4A142 142 0 0 1 1005.9 86.3" fill="none" stroke="#b324c5" stroke-width="28"/>
-    <path class="arrive" style="animation-delay:1.42s" d="M1010.7 88.2A142 142 0 0 1 1036.5 101.7" fill="none" stroke="#a623b7" stroke-width="28"/>
-    <path class="arrive" style="animation-delay:1.14s" d="M1040.7 104.6A142 142 0 0 1 1062.6 123.9" fill="none" stroke="#9821aa" stroke-width="28"/>
-    <path class="arrive" style="animation-delay:0.86s" d="M1065.9 127.8A142 142 0 0 1 1082.5 151.8" fill="none" stroke="#8b1f9c" stroke-width="28"/>
-    <path class="arrive" style="animation-delay:0.58s" d="M1084.9 156.3A142 142 0 0 1 1095.2 183.5" fill="none" stroke="#7e1e8e" stroke-width="28"/>
-    <path class="arrive" style="animation-delay:0.30s" d="M1096.4 188.5A142 142 0 0 1 1100.0 217.4" fill="none" stroke="#711c80" stroke-width="28"/>
-    <circle class="halo" cx="958.0" cy="78.0" r="22" fill="none" stroke="#e091eb" stroke-width="2"/>
-    <circle cx="1003.8" cy="198.8" r="2.2" fill="#e091eb" opacity=".7"/>
-    <circle cx="1011.0" cy="128.8" r="2.6" fill="#e091eb" opacity=".7"/>
-    <circle cx="993.5" cy="154.6" r="1.7" fill="#e091eb" opacity=".7"/>
-    <circle cx="1012.1" cy="162.5" r="1.8" fill="#e091eb" opacity=".7"/>
+    <path d="M838.0 220A120 120 0 0 1 1078.0 220Z" fill="#471f26" fill-opacity=".28"/>
+    <path class="arrive" style="animation-delay:0.30s" d="M816.0 217.4A142 142 0 0 1 819.5 188.5" fill="none" stroke="#603138" stroke-width="28"/>
+    <path class="arrive" style="animation-delay:0.58s" d="M820.7 183.5A142 142 0 0 1 831.1 156.3" fill="none" stroke="#6a383f" stroke-width="28"/>
+    <path class="arrive" style="animation-delay:0.86s" d="M833.5 151.8A142 142 0 0 1 850.0 127.8" fill="none" stroke="#733e46" stroke-width="28"/>
+    <path class="arrive" style="animation-delay:1.14s" d="M853.4 123.9A142 142 0 0 1 875.2 104.6" fill="none" stroke="#7c454c" stroke-width="28"/>
+    <path class="arrive" style="animation-delay:1.42s" d="M879.4 101.7A142 142 0 0 1 905.2 88.2" fill="none" stroke="#864c53" stroke-width="28"/>
+    <path class="arrive" style="animation-delay:1.70s" d="M910.0 86.3A142 142 0 0 1 938.3 79.4" fill="none" stroke="#90525a" stroke-width="28"/>
+    <path class="arrive" style="animation-delay:1.98s" d="M943.4 78.8A142 142 0 0 1 972.6 78.8" fill="none" stroke="#c9b4ad" stroke-width="34"/>
+    <path class="arrive" style="animation-delay:1.70s" d="M977.6 79.4A142 142 0 0 1 1005.9 86.3" fill="none" stroke="#90525a" stroke-width="28"/>
+    <path class="arrive" style="animation-delay:1.42s" d="M1010.7 88.2A142 142 0 0 1 1036.5 101.7" fill="none" stroke="#864c53" stroke-width="28"/>
+    <path class="arrive" style="animation-delay:1.14s" d="M1040.7 104.6A142 142 0 0 1 1062.6 123.9" fill="none" stroke="#7c454c" stroke-width="28"/>
+    <path class="arrive" style="animation-delay:0.86s" d="M1065.9 127.8A142 142 0 0 1 1082.5 151.8" fill="none" stroke="#733e46" stroke-width="28"/>
+    <path class="arrive" style="animation-delay:0.58s" d="M1084.9 156.3A142 142 0 0 1 1095.2 183.5" fill="none" stroke="#6a383f" stroke-width="28"/>
+    <path class="arrive" style="animation-delay:0.30s" d="M1096.4 188.5A142 142 0 0 1 1100.0 217.4" fill="none" stroke="#603138" stroke-width="28"/>
+    <circle class="halo" cx="958.0" cy="78.0" r="22" fill="none" stroke="#c9b4ad" stroke-width="2"/>
+    <circle cx="1003.8" cy="198.8" r="2.2" fill="#c9b4ad" opacity=".7"/>
+    <circle cx="1011.0" cy="128.8" r="2.6" fill="#c9b4ad" opacity=".7"/>
+    <circle cx="993.5" cy="154.6" r="1.7" fill="#c9b4ad" opacity=".7"/>
+    <circle cx="1012.1" cy="162.5" r="1.8" fill="#c9b4ad" opacity=".7"/>
     <rect x="0.0" y="248" width="300.5" height="12" fill="#721212"/><rect x="300.0" y="248" width="300.5" height="12" fill="#a0201c"/><rect x="600.0" y="248" width="300.5" height="12" fill="#853943"/><rect x="900.0" y="248" width="300.5" height="12" fill="#f0ffeb"/>
-    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><text x="56" y="56.6" fill="#ce56dd" font-size="15" font-weight="700" letter-spacing=".6">EntheoCommunity</text><text x="56" y="122.2" fill="#f0ffeb" font-size="60" font-weight="700" letter-spacing="-.5">.github</text><text x="56" y="166.0" fill="#decae4" font-size="23">The profile, the welcome, and the defaults every</text><text x="56" y="196.8" fill="#decae4" font-size="23">repository shares.</text></g>
+    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><text x="56" y="56.6" fill="#ac787f" font-size="15" font-weight="700" letter-spacing=".6">EntheoCommunity</text><text x="56" y="122.2" fill="#f0ffeb" font-size="60" font-weight="700" letter-spacing="-.5">.github</text><text x="56" y="166.0" fill="#d5decd" font-size="23">The profile, the welcome, and the defaults every</text><text x="56" y="196.8" fill="#d5decd" font-size="23">repository shares.</text></g>
   </g>
 </svg>
