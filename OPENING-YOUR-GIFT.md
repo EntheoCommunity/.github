@@ -9,7 +9,7 @@
 *Read this one first. It takes five minutes, and it asks you for nothing.*
 
 ![Walkthrough](https://img.shields.io/badge/Walkthrough-opening_your_gift-853943?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--12--15-a0201c?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--15-384820?style=flat-square)
 ![For](https://img.shields.io/badge/For-Entheo_Community-64748b?style=flat-square)
 
 </div>
