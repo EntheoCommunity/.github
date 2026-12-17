@@ -3,11 +3,27 @@
 </p>
 
 <p align="center">
+  <a href="https://www.entheo.community/"><img alt="Its own home: entheo.community" src="https://img.shields.io/badge/its_own_home-entheo.community-548442?style=for-the-badge"></a>
+  <a href="https://entheocommunity.github.io/calendar/"><img alt="Calendar: the community's gatherings" src="https://img.shields.io/badge/calendar-gatherings-853943?style=for-the-badge"></a>
+  <a href="https://entheocommunity.github.io/changelog-astro-public/map/"><img alt="Map: where everything is" src="https://img.shields.io/badge/map-where_everything_is-384820?style=for-the-badge"></a>
+</p>
+
+<p align="center">
+  <a href="https://entheocommunity.github.io/"><img alt="Front page" src="https://img.shields.io/badge/front_page-entheocommunity.github.io-548442?style=flat-square"></a>
+  <a href="https://entheocommunity.github.io/changelog-astro-public/"><img alt="AstroLog: changelog and library" src="https://img.shields.io/badge/AstroLog-changelog_%26_library-853943?style=flat-square"></a>
   <a href="https://github.com/EntheoCommunity/.github/blob/main/OPENING-YOUR-GIFT.md"><img alt="Opening your gift" src="https://img.shields.io/badge/opening-your_gift-853943?style=flat-square"></a>
   <img alt="Status: offered, not yet answered" src="https://img.shields.io/badge/status-offered,_not_yet_answered-721212?style=flat-square">
   <img alt="Set up on 2026-12-15" src="https://img.shields.io/badge/set_up-2026--12--15-384820?style=flat-square">
   <img alt="For Entheo Community" src="https://img.shields.io/badge/for-Entheo_Community-64748b?style=flat-square">
 </p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/map-pin.svg" width="16" height="16" alt=""> <b>You are here:</b> EntheoCommunity on GitHub · public · the organisation's profile</p>
+
+## <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
+
+1. <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/sprout.svg" width="16" height="16" alt=""> **Entheo Community's own home is [entheo.community](https://www.entheo.community/).** This is a home on GitHub, offered to the community as a gift and not yet answered.
+2. <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **Start at the [front page](https://entheocommunity.github.io/):** Questions, the handbook in its own words, Ask and the [calendar](https://entheocommunity.github.io/calendar/).
+3. <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/book-open.svg" width="16" height="16" alt=""> **Everything done here is in the [AstroLog](https://entheocommunity.github.io/changelog-astro-public/),** and every place at once is on its [map](https://entheocommunity.github.io/changelog-astro-public/map/).
 
 ## <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/sprout.svg" width="24" height="24" alt=""> A gift, offered
 
@@ -50,11 +66,13 @@ taken down, with one word. It asks nothing of a visitor.
 | [.github](https://github.com/EntheoCommunity/.github) | this profile, the decks in `decks/`, and the defaults every repository here shares |
 | [entheocommunity.github.io](https://github.com/EntheoCommunity/entheocommunity.github.io) | one quiet page that points to [entheo.community](https://www.entheo.community/), the community's own site. Closed to search engines until the community says |
 | [brand-assets](https://github.com/EntheoCommunity/brand-assets) | the community's own mark, as its own site serves it, with where each file came from; its colours; and a page on who may use them. All rights are the community's |
+| [calendar](https://github.com/EntheoCommunity/calendar) | the community's gatherings, as its own events page lists them, at [entheocommunity.github.io/calendar](https://entheocommunity.github.io/calendar/) |
+| [changelog-astro-public](https://github.com/EntheoCommunity/changelog-astro-public) | the AstroLog: everything done to this home, in plain words, with its [map](https://entheocommunity.github.io/changelog-astro-public/map/) (built pages only, copied in by a sync) |
 | [reading-room-public](https://github.com/EntheoCommunity/reading-room-public) | the reading room's public front page, and only the pages listed for visitors (copied in by a sync, never edited by hand) |
 | [ops-standard-operating-procedures-public](https://github.com/EntheoCommunity/ops-standard-operating-procedures-public) | the procedures listed for visitors (copied in by a sync, never edited by hand) |
 
-Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`. Their names are public;
-their contents are not.
+Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`, `changelog-astro`, `legal`,
+`ask-desk`. Their names are public; their contents are not.
 
 ## <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/shield-check.svg" width="24" height="24" alt=""> Community health
 
@@ -68,6 +86,11 @@ their contents are not.
 - **Code:** MIT, see [`LICENSE`](https://github.com/EntheoCommunity/.github/blob/main/LICENSE)
 - **Written content:** CC BY-SA 4.0, see [`LICENSE-CONTENT`](https://github.com/EntheoCommunity/.github/blob/main/LICENSE-CONTENT)
 - **The Entheo Community name and its mark:** the community's own, covered by neither licence, see [`TRADEMARKS.md`](https://github.com/EntheoCommunity/.github/blob/main/TRADEMARKS.md)
+
+## <img src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
+
+Noticed something? Open an issue in [.github](https://github.com/EntheoCommunity/.github/issues), or tell Christopher W in
+your own words. Nothing here speaks for the community, and one word from it changes any page.
 
 ---
 
