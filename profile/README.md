@@ -1,11 +1,11 @@
 <p align="center">
-  <img alt="EntheoCommunity on GitHub: small stars arrive one by one and join into a single constellation, in the community's wine red on a dark ground. A home on GitHub, offered as a gift to Entheo Community, and not yet answered." src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/banner.svg" width="100%">
+  <img alt="EntheoCommunity on GitHub: small stars arrive one by one and join into a single constellation, in the community's leaf green and wine on a dark olive ground. A home on GitHub, offered as a gift to Entheo Community, and not yet answered." src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/banner.svg" width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/EntheoCommunity/.github/blob/main/OPENING-YOUR-GIFT.md"><img alt="Opening your gift" src="https://img.shields.io/badge/opening-your_gift-853943?style=flat-square"></a>
   <img alt="Status: offered, not yet answered" src="https://img.shields.io/badge/status-offered,_not_yet_answered-721212?style=flat-square">
-  <img alt="Set up on 2026-12-15" src="https://img.shields.io/badge/set_up-2026--12--15-a0201c?style=flat-square">
+  <img alt="Set up on 2026-12-15" src="https://img.shields.io/badge/set_up-2026--12--15-384820?style=flat-square">
   <img alt="For Entheo Community" src="https://img.shields.io/badge/for-Entheo_Community-64748b?style=flat-square">
 </p>
 

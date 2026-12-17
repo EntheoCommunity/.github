@@ -9,7 +9,7 @@
 
 ![Holds](https://img.shields.io/badge/Holds-profile_·_decks_·_defaults-853943?style=flat-square)
 [![Licence](https://img.shields.io/badge/Licence-MIT_·_CC_BY--SA-721212?style=flat-square)](./LICENSE)
-![Set up](https://img.shields.io/badge/Set_up-2026--12--15-a0201c?style=flat-square)
+![Set up](https://img.shields.io/badge/Set_up-2026--12--15-384820?style=flat-square)
 ![For](https://img.shields.io/badge/For-Everyone_who_arrives-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** EntheoCommunity › `.github` · public · `main` is the working branch
