@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/banner-dark.svg">
-    <img alt="Entheo Community's own mark, twelve green petals around a six-pointed star inside a red ring, comes together from puzzle pieces that slide in and click into place, and the name appears beside it with the community's own first sentence: Entheo Community is a nationwide fellowship of individuals for whom entheogens and nature immersion are part of a spiritual way of life. In its own words, from entheo.community." src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/banner-light.svg" width="100%">
+    <img alt="Entheo Community's own mark, twelve green petals around a six-pointed star inside a red ring, comes together from puzzle pieces that slide in and click into place, beside the community's name and its own first sentence: Entheo Community is a nationwide fellowship of individuals for whom entheogens and nature immersion are part of a spiritual way of life. In its own words, from entheo.community." src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/banner-light.svg" width="100%">
   </picture>
 </p>
 

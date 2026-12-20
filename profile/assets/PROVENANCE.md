@@ -2,7 +2,7 @@
 
 | File | What it is | Where it came from | When |
 | --- | --- | --- | --- |
-| `banner-dark.svg`, `banner-light.svg` | the profile's moving banner, for dark and light pages: Entheo Community's own mark comes together from thirteen puzzle pieces, and the name and the community's own first sentence appear beside it | drawn by [`scripts/draw-puzzle-banner.py`](../../scripts/draw-puzzle-banner.py); the three-minute repeat added by `make-banner.py --again 180` from [drasticstatic/my-template](https://github.com/drasticstatic/my-template) | 2026-12-20 |
+| `banner-dark.svg`, `banner-light.svg` | the profile's moving banner, for dark and light pages: Entheo Community's own mark comes together from thirteen puzzle pieces beside the name and the community's own first sentence, which show within the first second | drawn by [`scripts/draw-puzzle-banner.py`](../../scripts/draw-puzzle-banner.py); the three-minute repeat added by `make-banner.py --again 180` from [drasticstatic/my-template](https://github.com/drasticstatic/my-template) | 2026-12-20 |
 | `banner.svg` | the constellation: nine stars join into one, in the community's leaf green and wine; it now opens the members' part of the page | drawn by `make-banner.py`; its words changed on 2026-12-20 to "Entheo Community's corner of GitHub. Its own home is entheo.community." | 2026-12-15 |
 | `icons/` | the icons on the profile | Lucide (ISC), recoloured | 2026-12-15 |
 

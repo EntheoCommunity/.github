@@ -13,8 +13,8 @@ make-banner.py is drasticstatic/my-template's scripts/make-banner.py (the three-
 The mark is never redrawn: one web-size copy of the community's own picture is embedded once, and thirteen
 clip-path windows onto it are the puzzle pieces (a keystone, six pieces of the star, six of the petals). They slide
 in and click together; at the click the whole, unclipped picture takes their place, so the finished frame is the
-mark exactly as the community's site serves it, with no seams. Then the name and the community's own first sentence
-fade in where they stand (the words never move).
+mark exactly as the community's site serves it, with no seams. The name and the community's own first sentence fade
+in within the first second, where they stand (the words never move), so a reader has them while the pieces gather.
 
 House rules kept (my-template/scripts/make-banner.py): motion only inside @media (prefers-reduced-motion:
 no-preference), everything outside it in its finished state; no script, no filter, no outside request; an opaque
@@ -183,9 +183,9 @@ def build(mark_b64, mark_type, cairo_b64, nunito_b64, theme):
         f"@keyframes ring {{ 0%, {pct(CLICK)} {{ opacity: 0; transform: scale(1) }} {pct(CLICK + 0.05)} {{ opacity: .85; "
         f"transform: scale(1); animation-timing-function: cubic-bezier(.2,.6,.3,1) }} {pct(CLICK + 1.0)} {{ opacity: 0; "
         f"transform: scale(1.24) }} 100% {{ opacity: 0; transform: scale(1.24) }} }}",
-        fade("w1", CLICK + 0.25, CLICK + 0.95),
-        fade("w2", CLICK + 0.5, CLICK + 1.2),
-        fade("w3", CLICK + 0.75, CLICK + 1.45),
+        fade("w1", 0.2, 0.8),
+        fade("w2", 0.35, 0.95),
+        fade("w3", 0.5, 1.1),
         "@keyframes breathe { 0%, 100% { opacity: 1 } 50% { opacity: .62 } }",
     ]
     css_anim += [
@@ -208,7 +208,7 @@ def build(mark_b64, mark_type, cairo_b64, nunito_b64, theme):
             f'<text x="{tx}" y="{216 + 33 * i}" class="line">{s}</text>' for i, s in enumerate(SENTENCE)) + "</g>"
         f'<text class="w3 foot" x="{tx}" y="{338}" fill="{th["foot"]}">In its own words, from entheo.community</text>')
     desc = ("Entheo Community's own mark comes together from thirteen puzzle pieces that slide in and click into "
-            "place, and then the community's name and its own first sentence appear beside it: Entheo Community is a "
+            "place, beside the community's name and its own first sentence: Entheo Community is a "
             "nationwide fellowship of individuals for whom entheogens and nature immersion are part of a spiritual way "
             "of life. In its own words, from entheo.community. With reduced motion, the finished picture shows at once.")
     style = f"""
