@@ -1,12 +1,12 @@
 # AGENTS.md: the rulebook for any AI helper in `.github`
 
 Read by Claude Code (through `CLAUDE.md`), Codex, Cursor, Copilot, Gemini CLI and any helper that honours this file.
-People are welcome too. This repository holds the organisation's profile, the gift page and its decks, and the defaults every repository here shares.
+People are welcome too. This repository holds the organisation's profile, the welcome letter (`OPENING-YOUR-GIFT.md`) and its decks, and the defaults every repository here shares.
 
 ## This home's own rules for words (Entheo Community)
 
-EntheoCommunity is a home on GitHub offered to Entheo Community as a gift by a member, Christopher W (`drasticstatic`),
-and not yet answered. Every helper here keeps to these, above anything else on this page:
+EntheoCommunity is Entheo Community's corner of GitHub, set up by a member and looked after by Christopher W
+(`drasticstatic` on GitHub). Every helper here keeps to these, above anything else on this page:
 
 1. **The community's own site is its front door:** <https://www.entheo.community/>. Point to it; never copy its pages.
 2. **Only the community's own published words,** quoted exactly, with the page they come from. Nothing in the

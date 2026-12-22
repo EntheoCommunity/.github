@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
   <title id="t">EntheoCommunity</title>
-  <desc id="d">A home on GitHub, offered to Entheo Community by a member, and not yet answered. The picture: 9 stars arrive and join into one constellation. With reduced motion, the finished picture shows at once.</desc>
+  <desc id="d">Entheo Community's corner of GitHub. Its own home is entheo.community. The picture: 9 stars arrive and join into one constellation. With reduced motion, the finished picture shows at once.</desc>
   <style>
     /* Motion only for readers who have not asked for less. Outside this block everything is in its finished state. */
     @media (prefers-reduced-motion: no-preference) {
@@ -43,6 +43,6 @@
     <circle class="arrive" style="animation-delay:1.83s" cx="907.5" cy="89.7" r="4.9" fill="#cbb8b0"/>
     <circle class="arrive" style="animation-delay:2.07s" cx="737.6" cy="205.8" r="5.9" fill="#cbb8b0"/>
     <rect x="0.0" y="248" width="300.5" height="12" fill="#384820"/><rect x="300.0" y="248" width="300.5" height="12" fill="#548442"/><rect x="600.0" y="248" width="300.5" height="12" fill="#853943"/><rect x="900.0" y="248" width="300.5" height="12" fill="#f0ffeb"/>
-    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><text x="56" y="56.6" fill="#ae7c83" font-size="15" font-weight="700" letter-spacing=".6">A GIFT · OFFERED</text><text x="56" y="122.2" fill="#f0ffeb" font-size="60" font-weight="700" letter-spacing="-.5">EntheoCommunity</text><text x="56" y="166.0" fill="#d2e0ce" font-size="23">A home on GitHub, offered to Entheo Community by</text><text x="56" y="196.8" fill="#d2e0ce" font-size="23">a member, and not yet answered.</text></g>
+    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><text x="56" y="56.6" fill="#ae7c83" font-size="15" font-weight="700" letter-spacing=".6">ENTHEO COMMUNITY · ON GITHUB</text><text x="56" y="122.2" fill="#f0ffeb" font-size="60" font-weight="700" letter-spacing="-.5">EntheoCommunity</text><text x="56" y="166.0" fill="#d2e0ce" font-size="23">Entheo Community's corner of GitHub.</text><text x="56" y="196.8" fill="#d2e0ce" font-size="23">Its own home is entheo.community.</text></g>
   </g>
 </svg>

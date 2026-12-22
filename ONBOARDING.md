@@ -2,15 +2,15 @@
 
 *For people joining the organisation, and for the AI helpers who read beside them.*
 
-**Never heard of GitHub? Start with [Opening your gift](OPENING-YOUR-GIFT.md)** ([PDF](OPENING-YOUR-GIFT.pdf)): what has been given, what to expect,
+**Never heard of GitHub? Start with [Opening your gift](OPENING-YOUR-GIFT.md)** ([PDF](OPENING-YOUR-GIFT.pdf)): what this home holds, what to expect,
 and the first ten minutes, in plain words. Five minutes, and it asks you for nothing.
 
 ## Who is who
 
 - **Entheo Community.** This home is kept for Entheo Community, with an owner's seat. What is said here in Entheo Community's name is Entheo Community's alone
   to decide, and nothing has been said yet.
-- **Christopher W** (`@drasticstatic`), with his helpers **Alfred** (Claude Code) and **Littlebird**, set this home up
-  as a gift and keeps these pages. He is the second owner: a spare key, so the place never depends on one person, and
+- **Christopher W** (`@drasticstatic`), a member, with his helpers **Alfred** (Claude Code) and **Littlebird**, set
+  this home up and looks after these pages. He is the second owner: a spare key, so the place never depends on one person, and
   he is the one to message about any of it.
 
 ## The invitation arrives by email

@@ -27,15 +27,15 @@
 | | Where | What it holds |
 |---|---|---|
 | <img src="assets/icons/user-round.svg" width="16" height="16" alt=""> | [`profile/`](profile/) | the organisation page GitHub shows, with its banner and icons |
-| <img src="assets/icons/gift.svg" width="16" height="16" alt=""> | [`OPENING-YOUR-GIFT.md`](OPENING-YOUR-GIFT.md) | **read this one first:** what has been given, what to expect, and what it could become, in plain words, with a [PDF](OPENING-YOUR-GIFT.pdf) |
+| <img src="assets/icons/book-marked.svg" width="16" height="16" alt=""> | [`OPENING-YOUR-GIFT.md`](OPENING-YOUR-GIFT.md) | **read this one first:** what this home holds, what to expect, and what it could become, in plain words, with a [PDF](OPENING-YOUR-GIFT.pdf) |
 | <img src="assets/icons/presentation.svg" width="16" height="16" alt=""> | [`decks/`](decks/) | two short decks on slides, each a PDF to open: [*Opening your gift*](decks/opening-your-gift.marp.pdf) ([source](decks/opening-your-gift.marp.md)) and the [welcome](decks/welcome.marp.pdf) in seven stops ([source](decks/welcome.marp.md)) |
 | <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> | [`ONBOARDING.md`](ONBOARDING.md) | for anyone who has joined: two-factor sign-in, bringing a helper, how the work is done |
 | <img src="assets/icons/git-pull-request.svg" width="16" height="16" alt=""> | [`CONTRIBUTING.md`](CONTRIBUTING.md) | the default contributing guide for repositories here that have none of their own |
 | <img src="assets/icons/shield-check.svg" width="16" height="16" alt=""> | [`SECURITY.md`](SECURITY.md) | how to report a security problem |
 | <img src="assets/icons/tags.svg" width="16" height="16" alt=""> | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE), [`LICENSE-CONTENT`](LICENSE-CONTENT) | code is MIT; written content is CC BY-SA 4.0; the name on the door and the mark belong to Entheo Community |
 
-This home is offered to Entheo Community as a gift, and it is not yet answered. Nothing here speaks for the community: its
-own words are on its own site, [entheo.community](https://www.entheo.community/).
+This home was set up by a member and is looked after by Christopher W (drasticstatic on GitHub). Nothing here speaks
+for the community: its own words are on its own site, [entheo.community](https://www.entheo.community/).
 
 ## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
 
