@@ -98,3 +98,7 @@ your own words. Nothing here speaks for the community, and one word from it chan
 ---
 
 <p align="center"><sub>Looked after by Christopher W (drasticstatic on GitHub), a member, with the drasticstatic lab. Entheo Community is welcome to reshape this space, take it over or have it taken down, at any time. Icons: Lucide (ISC).</sub></p>
+
+<p align="center">
+  <img alt="EntheoCommunity on GitHub as a constellation: small stars arrive one by one and join into a single constellation, in the community's leaf green and wine on a dark olive ground, beside the words Entheo Community's corner of GitHub, its own home is entheo.community." src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/banner.svg" width="100%">
+</p>
