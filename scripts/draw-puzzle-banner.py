@@ -16,6 +16,13 @@ in and click together; at the click the whole, unclipped picture takes their pla
 mark exactly as the community's site serves it, with no seams. The name and the community's own first sentence fade
 in within the first second, where they stand (the words never move), so a reader has them while the pieces gather.
 
+Then it keeps moving (Dec 22, 2026), for as long as the page is open: two soft lights, leaf green and rose, go slowly
+round behind the mark; a point of light travels a thin ring just outside it; twelve small lights, one beyond each
+petal's tip, brighten in turn; the halo breathes; and a few quiet motes rise in the ground. All of it is drawn behind
+or outside the mark, never over it, so the mark's shape, colours and wholeness never change. Every loop ends exactly
+where it began (a full turn, or a fade to nothing), so there is no jump. The lights around the mark show only while
+the whole mark stands, so the three-minute replay takes them away with the pieces and brings them back at the click.
+
 House rules kept (my-template/scripts/make-banner.py): motion only inside @media (prefers-reduced-motion:
 no-preference), everything outside it in its finished state; no script, no filter, no outside request; an opaque
 ground. Every timed animation starts at 0 s and carries its own timeline, so make-banner.py --again 180 --from
@@ -42,10 +49,12 @@ CLICK = 4.55
 THEMES = {
     "dark": dict(g0="#1b251c", g1="#10171b", glow="#853943", glow_o=".34", kicker="#d4bfbf", title="#f0ffeb",
                  text="#d2e0ce", foot="#9fb29a", seam="#f0ffeb", seam_o=".8", shade="#000000", shade_o=".42",
-                 ring="#f0ffeb", rail=("#384820", "#548442", "#853943", "#f0ffeb")),
+                 ring="#f0ffeb", leaf="#7cc062", rose="#d0586c", turn_o=".85", orbit="#d4bfbf", orbit_o=".28", spark="#fffbe6",
+                 bead="#c9f2b4", mote="#cfe8c0", rail=("#384820", "#548442", "#853943", "#f0ffeb")),
     "light": dict(g0="#f8fcf5", g1="#edf5e8", glow="#853943", glow_o=".10", kicker="#853943", title="#721212",
                   text="#3b2a2a", foot="#5c6b56", seam="#721212", seam_o=".55", shade="#3a0909", shade_o=".22",
-                  ring="#548442", rail=("#384820", "#548442", "#853943", "#a0201c")),
+                  ring="#548442", leaf="#6fae55", rose="#c4515f", turn_o=".62", orbit="#853943", orbit_o=".28", spark="#a0201c",
+                  bead="#548442", mote="#548442", rail=("#384820", "#548442", "#853943", "#a0201c")),
 }
 
 SENTENCE = ["Entheo Community is a nationwide fellowship of",
@@ -130,6 +139,43 @@ def pieces():
     return out
 
 
+TURN, ORBIT, ROUND = 26, 14, 24    # seconds: the two lights, the point on the ring, the twelve lights' round
+# x, y where each mote starts, its size, how far it rises, its sway, its own loop in seconds, and where it is at 0 s
+MOTES = [(52, 356, 2.6, 120, 14, 13, 2), (424, 372, 2.2, 90, -12, 15, 9), (560, 380, 2.4, 60, 10, 12, 5),
+         (806, 384, 2.4, 70, -12, 14, 11), (1010, 372, 3.0, 150, 18, 17, 4), (1088, 330, 2.4, 170, -16, 19, 13),
+         (1150, 376, 3.4, 190, 14, 16, 8), (1206, 300, 2.6, 160, -14, 18, 1), (1242, 368, 2.2, 140, -10, 15, 12)]
+
+
+def living(th):
+    """The motion that never stops: (what lies behind the mark, the motes in the ground, their rules, their keyframes)."""
+    far, near = R + 9, R + 18
+    # the travelling point draws a tail behind it: four arcs of one circle, each shorter and brighter than the last
+    tail = "".join(f'<path d="M{pol(far, -a)[0]:.1f} {pol(far, -a)[1]:.1f}A{far:.1f} {far:.1f} 0 0 1 {pol(far, 0)[0]:.1f} '
+                   f'{CY:.1f}" stroke-opacity="{o}"/>' for a, o in ((70, .16), (46, .24), (26, .4), (10, .7)))
+    beads = "".join(f'<circle class="bead b{i}" cx="{pol(near, -90 + 30 * i)[0]:.1f}" cy="{pol(near, -90 + 30 * i)[1]:.1f}" r="4"/>'
+                    for i in range(12))
+    light = lambda deg, g: (f'<circle cx="{pol(R * .84, deg)[0]:.1f}" cy="{pol(R * .84, deg)[1]:.1f}" r="{R * .62:.1f}" '
+                            f'fill="url(#{g})"/>')
+    around = (f'<g class="live"><g class="turn">{light(-90, "leaf")}{light(90, "rose")}</g>'
+              f'<circle cx="{CX:.1f}" cy="{CY:.1f}" r="{far:.1f}" fill="none" stroke="{th["orbit"]}" stroke-opacity="{th["orbit_o"]}" stroke-width="1.5"/>'
+              f'<g class="orbit" fill="none" stroke="{th["spark"]}" stroke-width="3.6" stroke-linecap="round">{tail}'
+              f'<circle cx="{CX + far:.1f}" cy="{CY:.1f}" r="4.6" fill="{th["spark"]}" stroke="none"/></g>'
+              f'<g fill="{th["bead"]}">{beads}</g></g>')
+    motes = f'<g fill="{th["mote"]}">' + "".join(
+        f'<circle class="mote m{i}" cx="{x}" cy="{y}" r="{r}"/>' for i, (x, y, r, *_) in enumerate(MOTES)) + "</g>"
+    rules = [f".live {{ animation: whole {T}s linear both; }}",
+             f".turn {{ animation: round {TURN}s linear infinite; }}",
+             f".orbit {{ animation: round {ORBIT}s linear infinite; }}"]
+    rules += [f".b{i} {{ animation: bead {ROUND}s ease-in-out {i * ROUND / 12 - ROUND:g}s infinite; }}" for i in range(12)]
+    rules += [f".m{i} {{ animation: m{i} {m[5]}s linear -{m[6]}s infinite; }}" for i, m in enumerate(MOTES)]
+    frames = ["@keyframes round { from { transform: rotate(0deg) } to { transform: rotate(360deg) } }",
+              "@keyframes bead { 0%, 100% { opacity: 1; transform: scale(1.35) } 14%, 86% { opacity: .22; transform: scale(.8) } }"]
+    frames += [f"@keyframes m{i} {{ 0% {{ opacity: 0; transform: translate(0px,0px) }} 25% {{ opacity: .75; transform: "
+               f"translate({m[4]}px,{-m[3] * .25:g}px) }} 70% {{ opacity: .55; transform: translate({-m[4] * .5:g}px,{-m[3] * .7:g}px) }} "
+               f"100% {{ opacity: 0; transform: translate(0px,{-m[3]}px) }} }}" for i, m in enumerate(MOTES)]
+    return around, motes, rules, frames
+
+
 def pct(t):
     return f"{max(0.0, min(100.0, t / T * 100)):.4g}%"
 
@@ -186,7 +232,7 @@ def build(mark_b64, mark_type, cairo_b64, nunito_b64, theme):
         fade("w1", 0.2, 0.8),
         fade("w2", 0.35, 0.95),
         fade("w3", 0.5, 1.1),
-        "@keyframes breathe { 0%, 100% { opacity: 1 } 50% { opacity: .62 } }",
+        "@keyframes breathe { 0%, 100% { opacity: 1; transform: scale(1) } 50% { opacity: .5; transform: scale(1.1) } }",
     ]
     css_anim += [
         f".whole {{ animation: whole {T}s linear both; }}",
@@ -195,8 +241,11 @@ def build(mark_b64, mark_type, cairo_b64, nunito_b64, theme):
         f".w1 {{ animation: w1 {T}s ease-out both; }}",
         f".w2 {{ animation: w2 {T}s ease-out both; }}",
         f".w3 {{ animation: w3 {T}s ease-out both; }}",
-        f".glow {{ animation: breathe 9s steps(54) {T}s infinite; }}",
+        f".glow {{ animation: breathe 9s ease-in-out infinite; }}",
     ]
+    around, motes, live_rules, live_frames = living(th)
+    css_anim += live_rules
+    css_frames += live_frames
     rail_w = W / 4
     rail = "".join(f'<rect x="{i * rail_w:.1f}" y="{H - 12}" width="{rail_w + 0.5:.1f}" height="12" fill="{c}"/>'
                    for i, c in enumerate(th["rail"]))
@@ -210,7 +259,8 @@ def build(mark_b64, mark_type, cairo_b64, nunito_b64, theme):
     desc = ("Entheo Community's own mark comes together from thirteen puzzle pieces that slide in and click into "
             "place, beside the community's name and its own first sentence: Entheo Community is a "
             "nationwide fellowship of individuals for whom entheogens and nature immersion are part of a spiritual way "
-            "of life. In its own words, from entheo.community. With reduced motion, the finished picture shows at once.")
+            "of life. In its own words, from entheo.community. Then soft lights keep going round behind the whole mark, "
+            "slowly, without an end. With reduced motion, the finished picture shows at once.")
     style = f"""
     @font-face {{ font-family: "Entheo Display"; font-weight: 200 1000; src: url(data:font/woff2;base64,{cairo_b64}) format("woff2"); }}
     @font-face {{ font-family: "Entheo Text"; font-weight: 200 1000; src: url(data:font/woff2;base64,{nunito_b64}) format("woff2"); }}
@@ -221,7 +271,10 @@ def build(mark_b64, mark_type, cairo_b64, nunito_b64, theme):
     .seam {{ fill: none; stroke: {th["seam"]}; stroke-opacity: {th["seam_o"]}; stroke-width: 1.5; stroke-linejoin: round; }}
     .shd {{ fill: {th["shade"]}; fill-opacity: {th["shade_o"]}; opacity: 0; }}
     .loose {{ opacity: 0; }}
-    .ring {{ opacity: 0; transform-box: view-box; transform-origin: {CX:.1f}px {CY:.1f}px; }}
+    .live, .mote {{ opacity: 0; }}
+    .ring {{ opacity: 0; }}
+    .ring, .glow, .turn, .orbit {{ transform-box: view-box; transform-origin: {CX:.1f}px {CY:.1f}px; }}
+    .bead {{ transform-box: fill-box; transform-origin: center; }}
     /* Motion only for readers who have not asked for less. Outside this block everything is in its finished state. */
     @media (prefers-reduced-motion: no-preference) {{
       {chr(10).join("      " + a for a in css_anim).strip()}
@@ -235,6 +288,8 @@ def build(mark_b64, mark_type, cairo_b64, nunito_b64, theme):
   <defs>
     <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{th["g0"]}"/><stop offset="1" stop-color="{th["g1"]}"/></linearGradient>
     <radialGradient id="warm"><stop offset="0" stop-color="{th["glow"]}" stop-opacity="{th["glow_o"]}"/><stop offset="1" stop-color="{th["glow"]}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="leaf"><stop offset="0" stop-color="{th["leaf"]}" stop-opacity="{th["turn_o"]}"/><stop offset="1" stop-color="{th["leaf"]}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="rose"><stop offset="0" stop-color="{th["rose"]}" stop-opacity="{th["turn_o"]}"/><stop offset="1" stop-color="{th["rose"]}" stop-opacity="0"/></radialGradient>
     <clipPath id="frame"><rect width="{W}" height="{H}" rx="18"/></clipPath>
     <image id="mk" x="{IMG_X:.2f}" y="{IMG_Y:.2f}" width="{S:.2f}" height="{S:.2f}" href="data:{mark_type};base64,{mark_b64}"/>
     {chr(10).join("    " + d for d in defs).strip()}
@@ -243,6 +298,8 @@ def build(mark_b64, mark_type, cairo_b64, nunito_b64, theme):
     <!-- an opaque ground: the same picture on light and dark pages -->
     <rect width="{W}" height="{H}" fill="url(#ground)"/>
     <circle class="glow" cx="{CX:.1f}" cy="{CY:.1f}" r="{R * 1.75:.1f}" fill="url(#warm)"/>
+    {motes}
+    {around}
     <g class="loose">
       {"".join(shade_layer)}
       {"".join(piece_layer)}
