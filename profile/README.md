@@ -5,6 +5,8 @@
   </picture>
 </p>
 
+<p align="center"><sub><a href="https://entheocommunity.github.io/replay/">Play it again</a></sub></p>
+
 <p align="center">
   <a href="https://www.entheo.community/"><img alt="Its own home: entheo.community" src="https://img.shields.io/badge/its_own_home-entheo.community-548442?style=for-the-badge"></a>
   <a href="https://entheocommunity.github.io/calendar/"><img alt="Calendar: the community's gatherings" src="https://img.shields.io/badge/calendar-gatherings-853943?style=for-the-badge"></a>
@@ -103,3 +105,5 @@ your own words. Nothing here speaks for the community, and one word from it chan
 <p align="center">
   <img alt="EntheoCommunity on GitHub as a constellation: small stars arrive one by one and join into a single constellation, in the community's leaf green and wine on a dark olive ground, beside the words Entheo Community's corner of GitHub, its own home is entheo.community." src="https://raw.githubusercontent.com/EntheoCommunity/.github/main/profile/assets/banner.svg" width="100%">
 </p>
+
+<p align="center"><sub><a href="https://entheocommunity.github.io/replay/">Play it again</a></sub></p>
