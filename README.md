@@ -31,6 +31,8 @@
 | <img src="assets/icons/presentation.svg" width="16" height="16" alt=""> | [`decks/`](decks/) | short decks on slides, each a PDF to open: a tour [for members](decks/for-the-community.marp.pdf) ([source](decks/for-the-community.marp.md)), [*Opening your gift*](decks/opening-your-gift.marp.pdf) ([source](decks/opening-your-gift.marp.md)) and the [welcome](decks/welcome.marp.pdf) in seven stops ([source](decks/welcome.marp.md)) |
 | <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> | [`ONBOARDING.md`](ONBOARDING.md) | for anyone who has joined: two-factor sign-in, bringing a helper, how the work is done |
 | <img src="assets/icons/git-pull-request.svg" width="16" height="16" alt=""> | [`CONTRIBUTING.md`](CONTRIBUTING.md) | the default contributing guide for repositories here that have none of their own |
+| <img src="assets/icons/git-pull-request.svg" width="16" height="16" alt=""> | [`COACH.md`](COACH.md) | for a helper or a person arriving: who looks after this home, how a change travels, what a helper never does |
+| <img src="assets/icons/git-pull-request.svg" width="16" height="16" alt=""> | [`CONTACTS.md`](CONTACTS.md) | who to reach for what, from this home's public pages |
 | <img src="assets/icons/shield-check.svg" width="16" height="16" alt=""> | [`SECURITY.md`](SECURITY.md) | how to report a security problem |
 | <img src="assets/icons/tags.svg" width="16" height="16" alt=""> | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE), [`LICENSE-CONTENT`](LICENSE-CONTENT) | code is MIT; written content is CC BY-SA 4.0; the name on the door and the mark belong to Entheo Community |
 
