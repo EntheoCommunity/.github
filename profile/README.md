@@ -107,3 +107,5 @@ your own words. Nothing here speaks for the community, and one word from it chan
 </p>
 
 <p align="center"><sub><a href="https://entheocommunity.github.io/replay/">Play it again</a></sub></p>
+
+<p align="center"><sub><a href="https://github.com/EntheoCommunity/.github/blob/main/DISCLAIMER.md">Disclaimer: offered as it is, in plain words</a></sub></p>
