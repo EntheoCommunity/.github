@@ -16,6 +16,7 @@
 <p align="center">
   <a href="https://entheocommunity.github.io/"><img alt="Front page" src="https://img.shields.io/badge/front_page-entheocommunity.github.io-548442?style=flat-square"></a>
   <a href="https://entheocommunity.github.io/changelog-astro-public/"><img alt="AstroLog: changelog and library" src="https://img.shields.io/badge/AstroLog-changelog_%26_library-853943?style=flat-square"></a>
+  <a href="https://entheocommunity.github.io/reading-room-public/"><img alt="Reading room, for visitors" src="https://img.shields.io/badge/reading_room-for_visitors-384820?style=flat-square"></a>
   <a href="https://github.com/EntheoCommunity/.github/blob/main/OPENING-YOUR-GIFT.md"><img alt="A letter for the community: what this home holds" src="https://img.shields.io/badge/a_letter-for_the_community-853943?style=flat-square"></a>
   <img alt="Looked after by Christopher W (drasticstatic on GitHub)" src="https://img.shields.io/badge/looked_after_by-Christopher_W-721212?style=flat-square">
   <img alt="Set up on 2026-12-15" src="https://img.shields.io/badge/set_up-2026--12--15-384820?style=flat-square">
