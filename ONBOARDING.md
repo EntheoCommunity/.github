@@ -2,7 +2,7 @@
 
 *For people joining the organisation, and for the AI helpers who read beside them.*
 
-**Never heard of GitHub? Start with [Opening your gift](OPENING-YOUR-GIFT.md)** ([PDF](OPENING-YOUR-GIFT.pdf)): what this home holds, what to expect,
+**Never heard of GitHub? Start with [Opening your home](OPENING-YOUR-GIFT.md)** ([PDF](OPENING-YOUR-GIFT.pdf)): what this home holds, what to expect,
 and the first ten minutes, in plain words. Five minutes, and it asks you for nothing.
 
 ## Who is who
@@ -42,7 +42,7 @@ An invitation lapses after a week. A lapsed one is simply sent again: one messag
 
 | Public (anyone) | Private (owners, and the readers they name) |
 |---|---|
-| this `.github` repository: the profile, the decks ([welcome](decks/welcome.marp.pdf), [opening your gift](decks/opening-your-gift.marp.pdf)) | `reading-room`: everything written for this home |
+| this `.github` repository: the profile, the decks ([welcome](decks/welcome.marp.pdf), [opening your home](decks/opening-your-gift.marp.pdf)) | `reading-room`: everything written for this home |
 | `entheocommunity.github.io`: the address kept for a website | `proposals`: ideas offered, never asked |
 | `brand-assets`: a shelf for a logo and pictures, and who may use them | `ops-standard-operating-procedures`: every procedure |
 | `reading-room-public`: the [visitors' front page](https://entheocommunity.github.io/reading-room-public/) | |
